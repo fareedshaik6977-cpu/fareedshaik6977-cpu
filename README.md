@@ -21,7 +21,7 @@
 ---
 
 ### About
-
+- Freelancer handling governments projects & client websites, coded dashboards, app development, AI enginner and admin panels
 - Developer at **NeuNet Tech Solutions** — client websites, coded dashboards and admin panels
 - Previously **Data Science Trainee / Analytics Instructor** at Apponix Technologies
 - **B.Tech Computer Science**, Gitam University Bengaluru
